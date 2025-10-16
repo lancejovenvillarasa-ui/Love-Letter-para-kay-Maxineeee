@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Heartfelt Gift for You, Maxine</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-image: url('https://i.imgur.com/zhkI6IH.jpeg');
+      background-size: contain;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-color: #F5F5E6;
+      color: #333;
+      padding: 20px;
+      transition: background 0.5s ease;
+    }
+
+    h1, h2, p, input, button {
+      transition: all 0.5s ease;
+    }
+
+    .white-text {
+      color: white;
+      text-shadow: 0 0 5px #333;
+    }
+
+    img {
+      border-radius: 10px;
+      margin: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    img:hover {
+      transform: scale(1.05);
+    }
+
+    .hidden {
+      display: none;
+      opacity: 0;
+      transition: opacity 0.8s ease;
+    }
+
+    .visible {
+      display: block;
+      opacity: 1;
+      transition: opacity 1s ease-in;
+    }
+
+    .gallery img {
+      width: 150px;
+      height: auto;
+      border: 2px solid white;
+    }
+
+    input {
+      padding: 8px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      background-color: #ff7b7b;
+      border: none;
+      color: white;
+      padding: 8px 15px;
+      border-radius: 10px;
+      cursor: pointer;
+      margin-top: 8px;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #ff4b4b;
+    }
+
+    @keyframes unlock {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    .lock-animation {
+      animation: unlock 1s ease-in-out;
+    }
+  </style>
+</head>
+<body>
+  <h1>A Special Gift for You, Maxine</h1>
+  <p>This personalized website is filled with surprises as an appreciation to you. Created for you on October 15, 2025, at 09:42 PM PST! Explore our love story!</p>
+
+  <section id="envelope">
+    <h2>Clickable Letter</h2>
+    <p>Click the envelope to reveal a heartfelt message.</p>
+    <img src="https://i.imgur.com/6RuRfry.png" alt="Envelope" onclick="revealMessage()" style="cursor: pointer;">
+    <div id="message" class="hidden">Hi Maxine, I created this website to give appreciation to our love and resilience in our relationship, especially these past few days of ups and downs. I love you more than words can say! 💖</div>
+  </section>
+
+  <section id="quiz" class="white-text">
+    <h2>Love Quiz Game</h2>
+    <p>Answer these questions about us to unlock special memories!</p>
+    <div id="question1">
+      <p>Question 1: Saan yung first place na pinuntahan natin nung last 3 days of summer natin?</p>
+      <input type="text" id="ans1" placeholder="e.g., Sa moon or sa Mars, or baka sa Jupiter">
+      <button onclick="checkAnswer(1, 'Quituinan Ranch')">Submit</button>
+      <div id="reward1" class="hidden">Correct! Here's a special photo:<br><img src="https://i.imgur.com/bb5duZI.jpeg" alt="Memory"></div>
+    </div>
+
+    <div id="question2" class="hidden">
+      <p>Question 2: What's our common drink that we often drink in a cafe?</p>
+      <input type="text" id="ans2" placeholder="e.g., Bomboclat drinks, chariz, basta lasang damo daw sabi ng iba">
+      <button onclick="checkAnswer(2, 'Matcha')">Submit</button>
+      <div id="reward2" class="hidden">Yes! Unlocked message: Yey! More grass drinks with you! 🌟</div>
+    </div>
+
+    <div id="question3" class="hidden">
+      <p>Question 3: What's my nickname?</p>
+      <input type="text" id="ans3" placeholder="e.g., Yours, ay sorry mali hahah, pero malay mo yan talaga ang answer hahah">
+      <button onclick="checkAnswer(3, 'Yours')">Submit</button>
+      <div id="reward3" class="hidden">Perpek! Final reward: Labyuuu! ❤️</div>
+    </div>
+  </section>
+
+  <section id="love-lock" class="white-text">
+    <h2>Virtual Love Lock</h2>
+    <p>Enter our special code (hint: my birthday) to unlock a surprise!</p>
+    <img src="https://i.imgur.com/qCLvyAj.gif" alt="Love Lock" style="width: 200px; height: auto; cursor: pointer;">
+    <input type="text" id="lock-code" placeholder="Enter our special code">
+    <button onclick="unlockLove()">Unlock</button>
+    <div id="unlock-message" class="hidden lock-animation">Eyyyyyyyy! 🔒❤️</div>
+  </section>
+
+  <section id="playlist" class="white-text">
+    <h2>Our Special Playlist</h2>
+    <p>Listen to these songs that remind me of us.</p>
+    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/37i9dQZF1DXdPec7aLTmlC?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+  </section>
+
+  <section id="memory-wall" class="white-text">
+    <h2>Memory Wall</h2>
+    <p>Our favorite moments together.</p>
+    <div class="gallery">
+      <img src="https://i.imgur.com/qexVG1a.jpeg" alt="Cherished Memory 1">
+      <img src="https://i.imgur.com/gwrjVIz.jpeg" alt="Cherished Memory 2">
+      <img src="https://i.imgur.com/W6ITq7B.jpeg" alt="Cherished Memory 3">
+      <img src="https://i.imgur.com/mYQdDlZ.jpeg" alt="Cherished Memory 4">
+      <img src="https://i.imgur.com/lpIEUQM.jpeg" alt="Cherished Memory 5">
+      <img src="https://i.imgur.com/OezkC5k.jpeg" alt="Cherished Memory 6">
+      <img src="https://i.imgur.com/tHb68vG.jpeg" alt="Cherished Memory 7">
+      <img src="https://i.imgur.com/jesBq3t.jpeg" alt="Cherished Memory 8">
+      <img src="https://i.imgur.com/6fLzmjr.jpeg" alt="Cherished Memory 9">
+      <img src="https://i.imgur.com/B4FLX4i.jpeg" alt="Cherished Memory 10">
+      <img src="https://i.imgur.com/eKPoLFW.jpeg" alt="Cherished Memory 11">
+    </div>
+  </section>
+
+  <!-- Background Music -->
+  <audio id="backgroundMusic" loop>
+    <source src="https://vocaroo.com/media_command.php?media=s=1fkQTlTuqmcd&command=download_mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+  <button onclick="toggleMusic()" style="position: fixed; top: 20px; right: 20px; z-index: 1000;">Play Music</button>
+
+  <script>
+    // Auto start music on first click
+    document.body.addEventListener('click', function() {
+      const music = document.getElementById('backgroundMusic');
+      if (music.paused) music.play().catch(err => console.log(err));
+    }, { once: true });
+
+    function revealMessage() {
+      const msg = document.getElementById('message');
+      msg.classList.remove('hidden');
+      msg.classList.add('visible');
+    }
+
+    function checkAnswer(qNum, correctAns) {
+      const ans = document.getElementById(`ans${qNum}`).value.trim();
+      const reward = document.getElementById(`reward${qNum}`);
+      if (ans.toLowerCase() === correctAns.toLowerCase()) {
+        reward.classList.remove('hidden');
+        reward.classList.add('visible');
+        if (qNum < 3) {
+          const nextQ = document.getElementById(`question${qNum + 1}`);
+          setTimeout(() => {
+            nextQ.classList.remove('hidden');
+            nextQ.classList.add('visible');
+          }, 800);
+        }
+      } else {
+        alert('Try again!');
+      }
+    }
+
+    function unlockLove() {
+      const code = document.getElementById('lock-code').value.trim();
+      if (code === '01/21/2003') {
+        const msg = document.getElementById('unlock-message');
+        msg.classList.remove('hidden');
+        msg.classList.add('visible');
+      } else {
+        alert('Wrong code! Hint: My birthday.');
+      }
+    }
+
+    function toggleMusic() {
+      const music = document.getElementById('backgroundMusic');
+      if (music.paused) {
+        music.play();
+      } else {
+        music.pause();
+      }
+    }
+  </script>
+</body>
+</html>
